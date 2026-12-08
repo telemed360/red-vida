@@ -51,7 +51,7 @@ Praticamente tudo que muda com frequência está em **um único arquivo**:
 1. `site.whatsapp` / `site.whatsappLabel` — número de atendimento (sem ele, os botões de WhatsApp levam para a seção de planos).
 2. `site.domain` / `site.url` — confirmar o domínio definitivo (hoje: `www.redvida.com.br`).
 3. `site.email`, `site.address`, `site.social` e `site.legal` (razão social, CNPJ, responsável técnico com CRM).
-4. Preços dos planos — está a tabela padrão (Individual 49,90 / 59,90 / 69,90 · Casal 79,90 / 89,90 / 99,90 · Familiar 129,90 / 159,90 / 169,90). Confirme com a Red Vida.
+4. Preços dos planos — está a tabela padrão (Individual 44,90 / 54,90 / 64,90 · Casal 79,90 / 89,90 / 99,90 · Familiar 119,90 / 139,90 / 159,90). Confirme com a Red Vida.
 
 Já configurados: `site.clinicUrl` (`clinica.redvida.com.br`, botão "Consultório virtual") e os nove
 `planGroups[].tiers[].checkoutUrl` (Individual, Casal e Familiar, créditos de 120 a 1.600).

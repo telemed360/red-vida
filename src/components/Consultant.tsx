@@ -59,7 +59,7 @@ export function Consultant() {
                 </h2>
 
                 <p className="mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-white/75">
-                  Seja um consultor Red Vida na sua região: apresente nossos planos de telemedicina para
+                  Seja um consultor Red Vida na sua região: apresente nossos planos de medicina online para
                   pessoas, famílias e empresas da sua cidade e conquiste uma renda recorrente vitalícia.
                 </p>
 

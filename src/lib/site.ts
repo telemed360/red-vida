@@ -17,8 +17,8 @@ export const site = {
   email: "",
 
   /** ⚠️ PENDENTE: WhatsApp de atendimento. Formato internacional, só dígitos (ex.: "5511999999999"). */
-  whatsapp: "",
-  whatsappLabel: "",
+  whatsapp: "5543991378882",
+  whatsappLabel: "(43) 99137-8882",
 
   /** Consultório virtual (plataforma de teleconsulta), botão do menu. */
   clinicUrl: "https://clinica.redvida.com.br/",
@@ -46,7 +46,7 @@ export const site = {
   },
 
   description:
-    "Consultas médicas online 24h por dia, com pronto atendimento, mais de 30 especialidades, nutrição e saúde mental. Planos a partir de R$ 49,90/mês com crédito mensal para medicamentos, sem carência e 100% digital.",
+    "Consultas médicas online 24h por dia, com pronto atendimento, 36 especialidades, nutrição e saúde mental. Planos a partir de R$ 44,90/mês com crédito mensal para medicamentos, sem carência e 100% digital.",
 
   hours: {
     urgencia: "Pronto atendimento 24h, todos os dias",
@@ -75,14 +75,14 @@ export const heroHighlights = [
   "Crédito mensal para medicamentos",
   "30% de desconto em exames",
   "Atendimento 24h, todos os dias",
-  "+30 especialidades médicas",
+  "36 especialidades médicas",
   "Regulamentado pelo Conselho Federal de Medicina",
   "Cobertura nacional",
 ] as const;
 
 export const stats = [
   { value: 24, suffix: "h", label: "Pronto atendimento", hint: "Clínico Geral, Generalista, Médico da Família, Pediatria, Geriatria, Psicologia e Nutrição Orientativa." },
-  { value: 30, prefix: "+", label: "Especialidades", hint: "Da Alergologia a Urologia." },
+  { value: 36, label: "Especialidades", hint: "Da Alergologia a Urologia." },
   { value: 0, suffix: "", label: "Carência e coparticipação", hint: "Use no mesmo dia da contratação" },
 ] as const;
 
@@ -102,7 +102,7 @@ export const pharmacyChains = [
 
 /* --------------------------------------------------------------- PLANOS */
 /**
- * Telemedicina + Farmácia + PBM. Cada tipo de plano tem 3 níveis de crédito
+ * Medicina online + Farmácia + PBM. Cada tipo de plano tem 3 níveis de crédito
  * ⚠️ CONFIRMAR preços com a Red Vida (usada a tabela padrão das outras marcas).
  * mensal para medicamentos (base: Crédito 01 = R$ 120, 02 = R$ 250, 03 = R$ 400 por pessoa).
  */
@@ -134,9 +134,9 @@ export const planGroups: PlanGroup[] = [
     who: "Para o titular",
     coverage: "Consultas ilimitadas para o titular",
     tiers: [
-      { code: "A01", level: 1, price: "49,90", credit: "120,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/b8eabfa7-7d96-4ba7-ac14-7f8c0be4073f/" },
-      { code: "A02", level: 2, price: "59,90", credit: "250,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/4185495b-55f2-41a6-900a-5d2209053f59/" },
-      { code: "A03", level: 3, price: "69,90", credit: "400,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/95c01df0-5823-4151-9d7c-80df1465a332/" },
+      { code: "A01", level: 1, price: "44,90", credit: "120,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/b8eabfa7-7d96-4ba7-ac14-7f8c0be4073f/" },
+      { code: "A02", level: 2, price: "54,90", credit: "250,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/4185495b-55f2-41a6-900a-5d2209053f59/" },
+      { code: "A03", level: 3, price: "64,90", credit: "400,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/95c01df0-5823-4151-9d7c-80df1465a332/" },
     ],
   },
   {
@@ -156,9 +156,9 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + 3 dependentes",
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
-      { code: "A07", level: 1, price: "129,90", credit: "480,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/ca23933d-a1db-4ff8-a999-171bcd9ecd28/" },
-      { code: "A08", level: 2, price: "159,90", credit: "1.000,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/b993e5a5-e71a-40ab-8513-7b203624fb9e/" },
-      { code: "A09", level: 3, price: "169,90", credit: "1.600,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/77c41514-7bcc-4698-bf81-aa8eee2bc1aa/" },
+      { code: "A07", level: 1, price: "119,90", credit: "480,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/ca23933d-a1db-4ff8-a999-171bcd9ecd28/" },
+      { code: "A08", level: 2, price: "139,90", credit: "1.000,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/b993e5a5-e71a-40ab-8513-7b203624fb9e/" },
+      { code: "A09", level: 3, price: "159,90", credit: "1.600,00", checkoutUrl: "https://clinica.redvida.com.br/checkout/77c41514-7bcc-4698-bf81-aa8eee2bc1aa/" },
     ],
   },
 ];
@@ -166,14 +166,14 @@ export const planGroups: PlanGroup[] = [
 /** Recursos comuns a todos os planos com PBM. */
 export const planFeatures = [
   "Pronto atendimento 24h",
-  "Mais de 30 especialidades médicas",
+  "36 especialidades médicas",
   "Crédito aceito em +25 mil farmácias",
   "30% de desconto em exames",
-  "Sem carência e sem fidelidade",
+  "Sem carência",
 ];
 
 /** Menor mensalidade, usada no hero e na descrição do site. */
-export const lowestPrice = "49,90";
+export const lowestPrice = "44,90";
 
 export const companyPlan = {
   name: "Plano Vida Empresarial",
@@ -182,7 +182,7 @@ export const companyPlan = {
   features: [
     "Cobertura completa para os colaboradores",
     "Pronto atendimento 24h para toda a equipe",
-    "+30 especialidades e saúde mental",
+    "36 especialidades e saúde mental",
     "Painel de gestão e relatórios de uso",
   ],
   cta: "Falar com consultor",
@@ -272,7 +272,7 @@ export const testimonials = [
 export const faq = [
   {
     q: "A Red Vida é um plano de saúde?",
-    a: "Não. A Red Vida é um serviço de telemedicina por assinatura, regulamentado pelo Conselho Federal de Medicina (Resolução CFM nº 2.314/2022). Não substitui um plano de saúde nem atende urgências que exijam socorro presencial. Nesses casos, procure o pronto-socorro mais próximo, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros).",
+    a: "Não. A Red Vida é um serviço de medicina online por assinatura, regulamentado pelo Conselho Federal de Medicina (Resolução CFM nº 2.314/2022). Não substitui um plano de saúde nem atende urgências que exijam socorro presencial. Nesses casos, procure o pronto-socorro mais próximo, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros).",
   },
   {
     q: "Como eu posso adquirir o medicamento?",
@@ -297,10 +297,6 @@ export const faq = [
   {
     q: "Preciso instalar algum aplicativo?",
     a: "Não é obrigatório. A consulta acontece pelo navegador do celular, tablet ou computador: basta ter câmera, microfone e internet.",
-  },
-  {
-    q: "Posso cancelar quando quiser?",
-    a: "Quer cancelar? Fácil. Você tem liberdade total, depois do primeiro mês, cancela sem multas, é só avisar com 30 dias de antecedência. No primeiro mês, se cancelar antecipadamente, há uma taxa de 10% sobre os meses restantes, isso garante que possamos manter a qualidade do serviço para todos. Simples assim.",
   },
   {
     q: "Como faço para agendar com especialista?",

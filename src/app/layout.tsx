@@ -32,7 +32,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Telemedicina & Farmácia`,
+    default: `${site.name} | Medicina Online & Farmácia`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -41,6 +41,7 @@ export const metadata: Metadata = {
     "consulta médica online",
     "pronto atendimento 24h",
     "plano de telemedicina",
+    "medicina online",
     "médico online",
     "Red Vida",
   ],
@@ -52,12 +53,12 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: site.url,
     siteName: site.name,
-    title: `${site.name} | Telemedicina & Farmácia`,
+    title: `${site.name} | Medicina Online & Farmácia`,
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} | Telemedicina & Farmácia`,
+    title: `${site.name} | Medicina Online & Farmácia`,
     description: site.description,
   },
   robots: {

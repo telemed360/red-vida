@@ -31,7 +31,7 @@ export function Hero() {
                     <span className="absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75 animate-pulseRing" />
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-500" />
                   </span>
-                  Telemedicina regulamentada pelo Conselho Federal de Medicina
+                  Medicina online regulamentada pelo Conselho Federal de Medicina
                 </span>
                 <a
                   href="#medicamentos"
@@ -54,7 +54,7 @@ export function Hero() {
 
             <Reveal delay={130}>
               <p className="lead mt-5 max-w-xl">
-                Pronto atendimento 24 horas, mais de 30 especialidades, saúde mental e nutrição,
+                Pronto atendimento 24 horas, 36 especialidades, saúde mental e nutrição,
                 tudo pelo celular, tablet ou computador. Você assina hoje e já consulta hoje.
               </p>
             </Reveal>

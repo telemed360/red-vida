@@ -15,7 +15,7 @@ export function Specialties() {
           <Reveal><span className="eyebrow-dark">Especialidades</span></Reveal>
           <Reveal delay={70}>
             <h2 className="mt-5 text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-              Mais de 30 especialidades, incluídas no seu plano
+              36 especialidades, incluídas no seu plano
             </h2>
           </Reveal>
           <Reveal delay={120}>

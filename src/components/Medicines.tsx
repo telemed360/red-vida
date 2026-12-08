@@ -17,7 +17,7 @@ const short = (v: string) => v.replace(",00", "");
 
 const perks = [
   { icon: FileText, text: "Receita digital válida em todo o Brasil" },
-  { icon: ShieldCheck, text: "Sem carência e sem fidelidade" },
+  { icon: ShieldCheck, text: "Sem carência" },
   { icon: BadgeCheck, text: "Marca, genéricos e similares" },
   { icon: Wallet, text: "Sem pagar do bolso, dentro do crédito" },
 ];
@@ -64,9 +64,6 @@ export function Medicines() {
                 <span className="relative z-10 bg-gradient-to-r from-accent-700 to-accent-600 bg-clip-text text-transparent">
                   100% coberto
                 </span>
-                <svg viewBox="0 0 300 18" preserveAspectRatio="none" className="absolute -bottom-1.5 left-0 h-2.5 w-full text-accent-300/70" aria-hidden>
-                  <path d="M3 13 C 80 3, 200 3, 297 11" stroke="currentColor" strokeWidth="6" fill="none" strokeLinecap="round" />
-                </svg>
               </span>{" "}
               pelo seu plano
             </h2>

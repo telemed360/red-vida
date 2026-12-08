@@ -77,7 +77,7 @@ export function About() {
             </Reveal>
             <Reveal delay={70}>
               <h2 className="mt-5 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-[2.6rem]">
-                Telemedicina moderna para cuidar de você e da sua família
+                Médico on-line moderno para cuidar de você e da sua família
               </h2>
             </Reveal>
             <Reveal delay={120}>

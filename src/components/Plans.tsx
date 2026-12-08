@@ -233,7 +233,7 @@ export function Plans() {
           </Reveal>
           <Reveal delay={120}>
             <p className="lead mt-4">
-              Telemedicina com crédito mensal para medicamentos. Sem taxa de contratação e sem carência.
+              Medicina online com crédito mensal para medicamentos. Sem taxa de contratação e sem carência.
             </p>
           </Reveal>
         </div>
