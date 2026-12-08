@@ -82,7 +82,7 @@ export const heroHighlights = [
 
 export const stats = [
   { value: 24, suffix: "h", label: "Pronto atendimento", hint: "Clínico Geral, Generalista, Médico da Família, Pediatria, Geriatria, Psicologia e Nutrição Orientativa." },
-  { value: 36, label: "Especialidades", hint: "Da Alergologia a Urologia." },
+  { value: 36, label: "Especialidades", hint: "De Cardiologia a Pediatria." },
   { value: 0, suffix: "", label: "Carência e coparticipação", hint: "Use no mesmo dia da contratação" },
 ] as const;
 
